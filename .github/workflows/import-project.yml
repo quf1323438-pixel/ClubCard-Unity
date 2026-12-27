@@ -1,0 +1,29 @@
+name: Import ClubCard v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-project.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and import release files
+        run: |
+          set -eu
+          test ! -e Assets
+          curl -fL --retry 3 'https://github.com/quf1323438-pixel/ClubCard-Unity/releases/download/v1.0.0/ClubCard.zip' -o /tmp/ClubCard.zip
+          echo '9703f76f72694dbf2fcd6f176cc986f79eb11da752444e85a9177b9ab54b5b20  /tmp/ClubCard.zip' | sha256sum -c -
+          python3 -m zipfile -e /tmp/ClubCard.zip /tmp/imported
+          mv /tmp/imported/ClubCard/{Assets,Packages,ProjectSettings,README.txt} .
+          test -s Assets/Scenes/Test.unity
+          printf '%s\n' '/Library/' '/Temp/' '/Logs/' '/UserSettings/' '/obj/' '/.vs/' '/.vscode/' '*.csproj' '*.sln' '*.slnx' '.DS_Store' > .gitignore
+          git add -f Assets Packages ProjectSettings README.txt .gitignore
+          test "$(git ls-files Assets Packages ProjectSettings README.txt | wc -l)" -eq 1544
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified ClubCard Unity project from v1.0.0'
+          git push origin HEAD:main
