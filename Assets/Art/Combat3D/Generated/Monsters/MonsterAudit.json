@@ -1,0 +1,1337 @@
+{
+    "generatedBy": "MonsterAssetSetup.Audit",
+    "status": "UNVERIFIED_UNTIL_PM_PLAY_CHECK",
+    "unityVersion": "6000.0.62f1",
+    "monsters": [
+        {
+            "key": "Jjakson",
+            "prefab": "PairHand",
+            "displayModel": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+            "displayChoice": "attackFbxAsDisplay",
+            "files": [
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+                    "role": "base",
+                    "meshCount": 1,
+                    "vertexCount": 1187,
+                    "triangleCount": 2009,
+                    "boneCount": 65,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.49617862701416018,
+                        "y": -0.07871025800704956,
+                        "z": -0.42986515164375307
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.44819849729537966,
+                        "y": 1.1060490608215333,
+                        "z": 0.4216547906398773
+                    },
+                    "bindHeight": 1.1847593784332276,
+                    "rootName": "tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006",
+                    "clips": [],
+                    "notes": [
+                        "no clips"
+                    ]
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+                    "role": "attack",
+                    "meshCount": 1,
+                    "vertexCount": 1189,
+                    "triangleCount": 2009,
+                    "boneCount": 33,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.49617868661880495,
+                        "y": -0.07871049642562866,
+                        "z": -0.4298652708530426
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.4481985569000244,
+                        "y": 1.1060490608215333,
+                        "z": 0.42165490984916689
+                    },
+                    "bindHeight": 1.1847596168518067,
+                    "rootName": "Spellbound_Jjakson_Attack",
+                    "clips": [
+                        {
+                            "name": "Jjakson_Attack",
+                            "length": 0.800000011920929,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 334,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0009333789348602295,
+                            "rootDeltaZ": 0.002533435821533203,
+                            "signature": "b0:-0.079,1.106|bm:-0.157,1.157|b1:-0.078,1.106"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Hit.fbx",
+                    "role": "hit",
+                    "meshCount": 1,
+                    "vertexCount": 1189,
+                    "triangleCount": 2009,
+                    "boneCount": 33,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.49617868661880495,
+                        "y": -0.07871049642562866,
+                        "z": -0.4298652708530426
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.4481985569000244,
+                        "y": 1.1060490608215333,
+                        "z": 0.42165490984916689
+                    },
+                    "bindHeight": 1.1847596168518067,
+                    "rootName": "Spellbound_Jjakson_Hit",
+                    "clips": [
+                        {
+                            "name": "Jjakson_Hit",
+                            "length": 0.6000000238418579,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 100,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.079,1.106|bm:-0.164,1.053|b1:-0.079,1.106"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack_Hit.fbx",
+                    "role": "attackHit",
+                    "meshCount": 1,
+                    "vertexCount": 1189,
+                    "triangleCount": 2009,
+                    "boneCount": 33,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.49617868661880495,
+                        "y": -0.07871049642562866,
+                        "z": -0.4298652708530426
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.4481985569000244,
+                        "y": 1.1060490608215333,
+                        "z": 0.42165490984916689
+                    },
+                    "bindHeight": 1.1847596168518067,
+                    "rootName": "Spellbound_Jjakson_Attack_Hit",
+                    "clips": [
+                        {
+                            "name": "Jjakson_AttackHit",
+                            "length": 1.6666667461395264,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 334,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.079,1.106|bm:-0.102,1.102|b1:-0.079,1.106"
+                        }
+                    ],
+                    "notes": []
+                }
+            ],
+            "compat": [
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 253.0 %; sample height ratio 0.38 @t=0.80",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.9968624114990236,
+                    "bindposeMaxDiffRelHeight": 2.5295114517211916,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.27582138776779177,
+                                "y": 0.2747849225997925,
+                                "z": -0.1662057340145111
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7318977117538452,
+                                "z": 0.15101268887519837
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.4000000059604645,
+                            "min": {
+                                "x": -0.30625808238983157,
+                                "y": 0.2205996811389923,
+                                "z": -0.10372443497180939
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7741140127182007,
+                                "z": 0.16280917823314668
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.800000011920929,
+                            "min": {
+                                "x": -0.27569353580474856,
+                                "y": 0.27705490589141848,
+                                "z": -0.16719016432762147
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7320839166641235,
+                                "z": 0.15249702334403993
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 253.0 %; ",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.9968624114990236,
+                    "bindposeMaxDiffRelHeight": 2.5295114517211916,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -1.379288673400879,
+                                "y": 1.3819293975830079,
+                                "z": -0.8306357860565186
+                            },
+                            "max": {
+                                "x": 0.6121807098388672,
+                                "y": 3.658661365509033,
+                                "z": 0.7640100717544556
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -1.4579001665115357,
+                                "y": 1.1595332622528077,
+                                "z": -1.0645018815994263
+                            },
+                            "max": {
+                                "x": 0.6121805906295776,
+                                "y": 3.7245371341705324,
+                                "z": 0.3532484769821167
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -1.3791073560714722,
+                                "y": 1.3739240169525147,
+                                "z": -0.8310285210609436
+                            },
+                            "max": {
+                                "x": 0.6121807098388672,
+                                "y": 3.6594889163970949,
+                                "z": 0.7550632357597351
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.49668121337890627,
+                                "y": -0.07871049642562866,
+                                "z": -0.4299674332141876
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.1058173179626465,
+                                "z": 0.42386218905448916
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -0.5385490655899048,
+                                "y": -0.11922091245651245,
+                                "z": -0.4683554470539093
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.127121925354004,
+                                "z": 0.3202901780605316
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -0.49617868661880495,
+                                "y": -0.07871049642562866,
+                                "z": -0.4298652708530426
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.1060490608215333,
+                                "z": 0.42165490984916689
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 253.0 %; sample height ratio 0.39 @t=1.67",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.9968624114990236,
+                    "bindposeMaxDiffRelHeight": 2.5295114517211916,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.27582138776779177,
+                                "y": 0.2747849225997925,
+                                "z": -0.1662057340145111
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7318977117538452,
+                                "z": 0.15101268887519837
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.2758339047431946,
+                                "y": 0.2764928936958313,
+                                "z": -0.16717574000358582
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7317168116569519,
+                                "z": 0.15270784497261048
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.27582138776779177,
+                                "y": 0.2747849225997925,
+                                "z": -0.1662057340145111
+                            },
+                            "max": {
+                                "x": 0.12243616580963135,
+                                "y": 0.7318977117538452,
+                                "z": 0.15101268887519837
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.49617868661880495,
+                                "y": -0.07871049642562866,
+                                "z": -0.4298652708530426
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.1060490608215333,
+                                "z": 0.42165490984916689
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.4953349828720093,
+                                "y": -0.07858043909072876,
+                                "z": -0.4298865497112274
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.1054251194000245,
+                                "z": 0.42347243428230288
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.49617868661880495,
+                                "y": -0.07871049642562866,
+                                "z": -0.4298652708530426
+                            },
+                            "max": {
+                                "x": 0.4481985569000244,
+                                "y": 1.1060490608215333,
+                                "z": 0.42165490984916689
+                            }
+                        }
+                    ]
+                }
+            ],
+            "verdictNotes": [
+                "Jjakson_Attack expected length 1.6667s (PM import 확인용)",
+                "리그 정상/동작 품질은 PM Play 검증 전 미확인"
+            ]
+        },
+        {
+            "key": "SignBearer",
+            "prefab": "SignHolder",
+            "displayModel": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+            "displayChoice": "attackFbxAsDisplay",
+            "files": [
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+                    "role": "base",
+                    "meshCount": 1,
+                    "vertexCount": 653,
+                    "triangleCount": 994,
+                    "boneCount": 78,
+                    "transformCount": 81,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.574006974697113,
+                        "y": -0.07782095670700073,
+                        "z": -0.4165059030056
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.59243243932724,
+                        "y": 1.1487700939178467,
+                        "z": 0.4073926508426666
+                    },
+                    "bindHeight": 1.2265911102294922,
+                    "rootName": "tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f",
+                    "clips": [],
+                    "notes": [
+                        "no clips"
+                    ]
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+                    "role": "attack",
+                    "meshCount": 1,
+                    "vertexCount": 653,
+                    "triangleCount": 994,
+                    "boneCount": 23,
+                    "transformCount": 81,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5740074515342712,
+                        "y": -0.07782119512557984,
+                        "z": -0.4165060222148895
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5924325585365295,
+                        "y": 1.1487703323364258,
+                        "z": 0.4073926508426666
+                    },
+                    "bindHeight": 1.2265915870666505,
+                    "rootName": "Spellbound_SignBearer_Attack",
+                    "clips": [
+                        {
+                            "name": "SignBearer_Attack",
+                            "length": 0.8000000715255737,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 371,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.078,1.149|bm:-0.362,1.117|b1:-0.078,1.148"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Hit.fbx",
+                    "role": "hit",
+                    "meshCount": 1,
+                    "vertexCount": 653,
+                    "triangleCount": 994,
+                    "boneCount": 23,
+                    "transformCount": 81,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5740074515342712,
+                        "y": -0.07782119512557984,
+                        "z": -0.4165060222148895
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5924325585365295,
+                        "y": 1.1487703323364258,
+                        "z": 0.4073926508426666
+                    },
+                    "bindHeight": 1.2265915870666505,
+                    "rootName": "Spellbound_SignBearer_Hit",
+                    "clips": [
+                        {
+                            "name": "SignBearer_Hit",
+                            "length": 0.6000000238418579,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 80,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.078,1.149|bm:0.045,1.114|b1:-0.078,1.149"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack_Hit.fbx",
+                    "role": "attackHit",
+                    "meshCount": 1,
+                    "vertexCount": 653,
+                    "triangleCount": 994,
+                    "boneCount": 23,
+                    "transformCount": 81,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5740074515342712,
+                        "y": -0.07782119512557984,
+                        "z": -0.4165060222148895
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5924325585365295,
+                        "y": 1.1487703323364258,
+                        "z": 0.4073926508426666
+                    },
+                    "bindHeight": 1.2265915870666505,
+                    "rootName": "Spellbound_SignBearer_Attack_Hit",
+                    "clips": [
+                        {
+                            "name": "SignBearer_AttackHit",
+                            "length": 1.6666667461395264,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 371,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.078,1.149|bm:-0.070,1.142|b1:-0.078,1.149"
+                        }
+                    ],
+                    "notes": []
+                }
+            ],
+            "compat": [
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 169.3 %; sample height ratio 0.34 @t=0.80",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.076155662536621,
+                    "bindposeMaxDiffRelHeight": 1.692622423171997,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.1888301819562912,
+                                "y": -0.17236283421516419,
+                                "z": -0.07963862270116806
+                            },
+                            "max": {
+                                "x": 0.13172908127307893,
+                                "y": 0.24868014454841615,
+                                "z": 0.0851411297917366
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.40000003576278689,
+                            "min": {
+                                "x": -0.3444816470146179,
+                                "y": -0.14977869391441346,
+                                "z": -0.07991314679384232
+                            },
+                            "max": {
+                                "x": -0.05574297904968262,
+                                "y": 0.2650567591190338,
+                                "z": 0.08165036886930466
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8000000715255737,
+                            "min": {
+                                "x": -0.18820953369140626,
+                                "y": -0.17238673567771913,
+                                "z": -0.0795254185795784
+                            },
+                            "max": {
+                                "x": 0.13172173500061036,
+                                "y": 0.24853187799453736,
+                                "z": 0.08508499711751938
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 169.3 %; sample height ratio 0.34 @t=0.60",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.076155662536621,
+                    "bindposeMaxDiffRelHeight": 1.692622423171997,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.18817807734012605,
+                                "y": -0.17261677980422975,
+                                "z": -0.07963863760232926
+                            },
+                            "max": {
+                                "x": 0.13113485276699067,
+                                "y": 0.24868017435073853,
+                                "z": 0.08514111489057541
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -0.05137120187282562,
+                                "y": -0.15860268473625184,
+                                "z": -0.07391079515218735
+                            },
+                            "max": {
+                                "x": 0.27747631072998049,
+                                "y": 0.2511015832424164,
+                                "z": 0.0835222378373146
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -0.18883012235164643,
+                                "y": -0.1723628044128418,
+                                "z": -0.07963863015174866
+                            },
+                            "max": {
+                                "x": 0.13172905147075654,
+                                "y": 0.24868017435073853,
+                                "z": 0.085141122341156
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.5740074515342712,
+                                "y": -0.07836979627609253,
+                                "z": -0.4165060222148895
+                            },
+                            "max": {
+                                "x": 0.5924325585365295,
+                                "y": 1.1487703323364258,
+                                "z": 0.4073926508426666
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -0.45579254627227785,
+                                "y": -0.0636414885520935,
+                                "z": -0.3878668248653412
+                            },
+                            "max": {
+                                "x": 0.6739059686660767,
+                                "y": 1.1080639362335206,
+                                "z": 0.3992983400821686
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -0.5740074515342712,
+                                "y": -0.07782119512557984,
+                                "z": -0.4165060222148895
+                            },
+                            "max": {
+                                "x": 0.5924325585365295,
+                                "y": 1.1487700939178467,
+                                "z": 0.4073927700519562
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 169.3 %; sample height ratio 0.34 @t=1.67",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 2.076155662536621,
+                    "bindposeMaxDiffRelHeight": 1.692622423171997,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.1888301819562912,
+                                "y": -0.17236283421516419,
+                                "z": -0.07963862270116806
+                            },
+                            "max": {
+                                "x": 0.13172908127307893,
+                                "y": 0.24868014454841615,
+                                "z": 0.0851411297917366
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.18792106211185456,
+                                "y": -0.17247790098190309,
+                                "z": -0.0792875662446022
+                            },
+                            "max": {
+                                "x": 0.13145731389522553,
+                                "y": 0.24822145700454713,
+                                "z": 0.08495309203863144
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.1888301819562912,
+                                "y": -0.17236283421516419,
+                                "z": -0.07963863015174866
+                            },
+                            "max": {
+                                "x": 0.13172908127307893,
+                                "y": 0.24868014454841615,
+                                "z": 0.085141122341156
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.5740074515342712,
+                                "y": -0.07782119512557984,
+                                "z": -0.4165060222148895
+                            },
+                            "max": {
+                                "x": 0.5924325585365295,
+                                "y": 1.1487703323364258,
+                                "z": 0.4073926508426666
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.5741816759109497,
+                                "y": -0.07808643579483032,
+                                "z": -0.41475069522857668
+                            },
+                            "max": {
+                                "x": 0.589856743812561,
+                                "y": 1.1464769840240479,
+                                "z": 0.4064525365829468
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.5740074515342712,
+                                "y": -0.07782119512557984,
+                                "z": -0.4165060222148895
+                            },
+                            "max": {
+                                "x": 0.5924325585365295,
+                                "y": 1.1487700939178467,
+                                "z": 0.4073927700519562
+                            }
+                        }
+                    ]
+                }
+            ],
+            "verdictNotes": [
+                "Jjakson_Attack expected length 1.6667s (PM import 확인용)",
+                "리그 정상/동작 품질은 PM Play 검증 전 미확인"
+            ]
+        },
+        {
+            "key": "Jester",
+            "prefab": "Clown",
+            "displayModel": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+            "displayChoice": "attackFbxAsDisplay",
+            "files": [
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+                    "role": "base",
+                    "meshCount": 1,
+                    "vertexCount": 7192,
+                    "triangleCount": 11130,
+                    "boneCount": 65,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5128753185272217,
+                        "y": -0.07288134098052979,
+                        "z": -0.4336129426956177
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.579085111618042,
+                        "y": 1.1292738914489747,
+                        "z": 0.3373572826385498
+                    },
+                    "bindHeight": 1.2021552324295045,
+                    "rootName": "tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a",
+                    "clips": [],
+                    "notes": [
+                        "no clips"
+                    ]
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+                    "role": "attack",
+                    "meshCount": 1,
+                    "vertexCount": 7202,
+                    "triangleCount": 11130,
+                    "boneCount": 54,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5128754377365112,
+                        "y": -0.07288146018981934,
+                        "z": -0.4336126744747162
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5790849924087524,
+                        "y": 1.1292741298675538,
+                        "z": 0.3973640501499176
+                    },
+                    "bindHeight": 1.202155590057373,
+                    "rootName": "Spellbound_Jester_Attack",
+                    "clips": [
+                        {
+                            "name": "Jester_Attack",
+                            "length": 0.8000000715255737,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 358,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.073,1.129|bm:0.024,1.136|b1:-0.073,1.130"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Hit.fbx",
+                    "role": "hit",
+                    "meshCount": 1,
+                    "vertexCount": 7202,
+                    "triangleCount": 11130,
+                    "boneCount": 54,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5128754377365112,
+                        "y": -0.07288146018981934,
+                        "z": -0.4336126744747162
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5790849924087524,
+                        "y": 1.1292741298675538,
+                        "z": 0.3973640501499176
+                    },
+                    "bindHeight": 1.202155590057373,
+                    "rootName": "Spellbound_Jester_Hit",
+                    "clips": [
+                        {
+                            "name": "Jester_Hit",
+                            "length": 0.6000000238418579,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 140,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.073,1.131|bm:-0.003,1.107|b1:-0.073,1.129"
+                        }
+                    ],
+                    "notes": []
+                },
+                {
+                    "assetPath": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack_Hit.fbx",
+                    "role": "attackHit",
+                    "meshCount": 1,
+                    "vertexCount": 7202,
+                    "triangleCount": 11130,
+                    "boneCount": 54,
+                    "transformCount": 68,
+                    "materialCount": 1,
+                    "animationType": "Generic",
+                    "avatarValid": true,
+                    "avatarHuman": false,
+                    "bindBoundsMin": {
+                        "x": -0.5128754377365112,
+                        "y": -0.07288146018981934,
+                        "z": -0.4336126744747162
+                    },
+                    "bindBoundsMax": {
+                        "x": 0.5790849924087524,
+                        "y": 1.1292741298675538,
+                        "z": 0.3973640501499176
+                    },
+                    "bindHeight": 1.202155590057373,
+                    "rootName": "Spellbound_Jester_Attack_Hit",
+                    "clips": [
+                        {
+                            "name": "Jester_AttackHit",
+                            "length": 1.6666667461395264,
+                            "frameRate": 30.0,
+                            "loop": false,
+                            "curveBindings": 358,
+                            "unresolvedBindings": 0,
+                            "rootDeltaX": 0.0,
+                            "rootDeltaY": 0.0,
+                            "rootDeltaZ": 0.0,
+                            "signature": "b0:-0.073,1.129|bm:-0.039,1.111|b1:-0.073,1.129"
+                        }
+                    ],
+                    "notes": []
+                }
+            ],
+            "compat": [
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 261.4 %; sample height ratio 0.35 @t=0.80",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 3.142576217651367,
+                    "bindposeMaxDiffRelHeight": 2.6141185760498049,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.29779210686683657,
+                                "y": 0.26809829473495486,
+                                "z": -0.11951902508735657
+                            },
+                            "max": {
+                                "x": 0.33466240763664248,
+                                "y": 0.6896910071372986,
+                                "z": 0.09776309132575989
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.40000003576278689,
+                            "min": {
+                                "x": -0.17020687460899354,
+                                "y": 0.26809829473495486,
+                                "z": -0.07267221808433533
+                            },
+                            "max": {
+                                "x": 0.21294674277305604,
+                                "y": 0.6870453953742981,
+                                "z": 0.2036348581314087
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8000000715255737,
+                            "min": {
+                                "x": -0.29755493998527529,
+                                "y": 0.26809829473495486,
+                                "z": -0.12042888253927231
+                            },
+                            "max": {
+                                "x": 0.3352927267551422,
+                                "y": 0.6895826458930969,
+                                "z": 0.09567085653543472
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 261.4 %; ",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 3.142576217651367,
+                    "bindposeMaxDiffRelHeight": 2.6141185760498049,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -1.4894071817398072,
+                                "y": 1.3404912948608399,
+                                "z": -0.6002392172813416
+                            },
+                            "max": {
+                                "x": 1.6703156232833863,
+                                "y": 3.449169158935547,
+                                "z": 0.4989573359489441
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -1.1417814493179322,
+                                "y": 1.3404910564422608,
+                                "z": -0.5172610878944397
+                            },
+                            "max": {
+                                "x": 1.3165043592453004,
+                                "y": 3.435399293899536,
+                                "z": 0.7632462382316589
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -1.4889602661132813,
+                                "y": 1.3404912948608399,
+                                "z": -0.5975950360298157
+                            },
+                            "max": {
+                                "x": 1.6733121871948243,
+                                "y": 3.4484543800354006,
+                                "z": 0.4888153672218323
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.5132191181182861,
+                                "y": -0.07288146018981934,
+                                "z": -0.43614745140075686
+                            },
+                            "max": {
+                                "x": 0.5788106918334961,
+                                "y": 1.1307668685913087,
+                                "z": 0.3950197696685791
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.30000001192092898,
+                            "min": {
+                                "x": -0.41397616267204287,
+                                "y": -0.07288146018981934,
+                                "z": -0.41406944394111636
+                            },
+                            "max": {
+                                "x": 0.5533545017242432,
+                                "y": 1.132070541381836,
+                                "z": 0.36479517817497256
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.6000000238418579,
+                            "min": {
+                                "x": -0.5128754377365112,
+                                "y": -0.07288146018981934,
+                                "z": -0.4336126744747162
+                            },
+                            "max": {
+                                "x": 0.5790849924087524,
+                                "y": 1.1292741298675538,
+                                "z": 0.3973640501499176
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack_Hit.fbx",
+                    "compatible": false,
+                    "reason": "bindpose diff 261.4 %; sample height ratio 0.35 @t=1.67",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 3.142576217651367,
+                    "bindposeMaxDiffRelHeight": 2.6141185760498049,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.29779210686683657,
+                                "y": 0.26809829473495486,
+                                "z": -0.11951902508735657
+                            },
+                            "max": {
+                                "x": 0.33466240763664248,
+                                "y": 0.6896910071372986,
+                                "z": 0.09776309132575989
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.29746827483177187,
+                                "y": 0.26809829473495486,
+                                "z": -0.11988873034715653
+                            },
+                            "max": {
+                                "x": 0.3349241316318512,
+                                "y": 0.6896091103553772,
+                                "z": 0.0967777892947197
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.29779210686683657,
+                                "y": 0.26809829473495486,
+                                "z": -0.11951902508735657
+                            },
+                            "max": {
+                                "x": 0.33466240763664248,
+                                "y": 0.6896910071372986,
+                                "z": 0.09776309132575989
+                            }
+                        }
+                    ]
+                },
+                {
+                    "display": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+                    "clipSource": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack_Hit.fbx",
+                    "compatible": true,
+                    "reason": "curves resolved, bindpose diff 0.0 %, bounds sane",
+                    "hierarchyEqual": true,
+                    "onlyInDisplay": 0,
+                    "onlyInClipSource": 0,
+                    "unresolvedCurveBindings": 0,
+                    "bindposeMaxDiffMeters": 0.0,
+                    "bindposeMaxDiffRelHeight": 0.0,
+                    "sampledBounds": [
+                        {
+                            "label": "display+clip",
+                            "t": 0.0,
+                            "min": {
+                                "x": -0.5128754377365112,
+                                "y": -0.07288146018981934,
+                                "z": -0.4336126744747162
+                            },
+                            "max": {
+                                "x": 0.5790849924087524,
+                                "y": 1.1292741298675538,
+                                "z": 0.3973640501499176
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 0.8333333730697632,
+                            "min": {
+                                "x": -0.5119495391845703,
+                                "y": -0.07288146018981934,
+                                "z": -0.43414872884750368
+                            },
+                            "max": {
+                                "x": 0.5797375440597534,
+                                "y": 1.1297565698623658,
+                                "z": 0.39714688062667849
+                            }
+                        },
+                        {
+                            "label": "display+clip",
+                            "t": 1.6666667461395264,
+                            "min": {
+                                "x": -0.5128754377365112,
+                                "y": -0.07288146018981934,
+                                "z": -0.4336126744747162
+                            },
+                            "max": {
+                                "x": 0.5790849924087524,
+                                "y": 1.1292741298675538,
+                                "z": 0.3973640501499176
+                            }
+                        }
+                    ]
+                }
+            ],
+            "verdictNotes": [
+                "Jjakson_Attack expected length 1.6667s (PM import 확인용)",
+                "리그 정상/동작 품질은 PM Play 검증 전 미확인"
+            ]
+        }
+    ],
+    "errors": []
+}

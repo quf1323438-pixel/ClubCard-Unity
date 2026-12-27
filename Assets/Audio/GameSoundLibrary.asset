@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8befc143658bf482fb88f2912b735f5c, type: 3}
+  m_Name: GameSoundLibrary
+  m_EditorClassIdentifier: 
+  titleBgm: {fileID: 8300000, guid: 2c883db9e292b454597a8cafb1f1ed5d, type: 3}
+  mapBgm: {fileID: 8300000, guid: 2c883db9e292b454597a8cafb1f1ed5d, type: 3}
+  battleBgm: {fileID: 8300000, guid: f50df912e91914171b7664fc89318b20, type: 3}
+  shopBgm: {fileID: 8300000, guid: ca1086d7b6ecf42ff935af7c2124df0f, type: 3}
+  encounterBgm: {fileID: 8300000, guid: ea1531f7b6fe3486ea7f19995e5bea5d, type: 3}
+  bgmVolume: 0.5
+  curtainClose:
+    clips:
+    - {fileID: 8300000, guid: 987b04f792ab445eb992baf384ba00f6, type: 3}
+    volume: 0.8
+  curtainOpen:
+    clips:
+    - {fileID: 8300000, guid: ac253c777fd33403689e6e6ecac9a12b, type: 3}
+    volume: 0.8
+  uiButton:
+    clips:
+    - {fileID: 8300000, guid: 29b4908bf3764467ba0c490fe73bddc5, type: 3}
+    volume: 0.5
+  cardSelect:
+    clips:
+    - {fileID: 8300000, guid: bf138b7c9fe6245d9b34cce53e0124ff, type: 3}
+    volume: 0.85
+  stamp:
+    clips:
+    - {fileID: 8300000, guid: fe778609fe8fd4db18e0f12a44b38775, type: 3}
+    volume: 0.9
+  battleVictory:
+    clips:
+    - {fileID: 8300000, guid: 2cd16acabfdd740358c05b40a0584015, type: 3}
+    volume: 0.8
+  battleDefeat:
+    clips:
+    - {fileID: 8300000, guid: 799e658e9e72e4b1bbab76281891831b, type: 3}
+    volume: 0.8
+  gameClear:
+    clips:
+    - {fileID: 8300000, guid: 594e0caa1db374a23a901094b824381c, type: 3}
+    volume: 0.8
+  warriorAttack:
+    clips:
+    - {fileID: 8300000, guid: 20aa458e2ba3242c4aa00ef14acac2f5, type: 3}
+    - {fileID: 8300000, guid: 106de117d58ef41e59e767d631a7a68b, type: 3}
+    - {fileID: 8300000, guid: 4cb90c9e64fb2423d9ed5e55e97cd73a, type: 3}
+    - {fileID: 8300000, guid: 6eda9e35dd7a14874ae2a460f9e7667b, type: 3}
+    - {fileID: 8300000, guid: 715e7a062bf7f40e29e96dd5e49f6749, type: 3}
+    volume: 0.9
+  archerAttack:
+    clips:
+    - {fileID: 8300000, guid: a13d712ab5dff4ee48a7f0296c306617, type: 3}
+    - {fileID: 8300000, guid: bcd6f1e6f1b49461eaa3cf2830cd63aa, type: 3}
+    - {fileID: 8300000, guid: 8d5b0639971834545bb39f1485e88133, type: 3}
+    - {fileID: 8300000, guid: e2c82a43574ef4be1bffabca5d58b0f7, type: 3}
+    - {fileID: 8300000, guid: f6c30dad5aef94cf7b0a72716ff23140, type: 3}
+    volume: 0.9
+  mageAttack:
+    clips:
+    - {fileID: 8300000, guid: 1b33e966b0bd34558bc5c980cb31ba0c, type: 3}
+    - {fileID: 8300000, guid: 6d6b6d45c991242a9af8102d6b57e2cf, type: 3}
+    - {fileID: 8300000, guid: 901d6df3b635047bb9babf3089163623, type: 3}
+    - {fileID: 8300000, guid: 61b31297aacfa4d1f9f649c351496e13, type: 3}
+    - {fileID: 8300000, guid: 0273ec17b06ba4368a2a481f1df1246a, type: 3}
+    volume: 0.9
+  monsterAttack:
+    clips:
+    - {fileID: 8300000, guid: 1e6e423fcc7bf4cd693ca5b37fee2f47, type: 3}
+    - {fileID: 8300000, guid: 5eb3513333fd34aee93b6178760ec70f, type: 3}
+    - {fileID: 8300000, guid: 5a0e19a621bb34d55a5ce535f4516820, type: 3}
+    - {fileID: 8300000, guid: e01604a8814224c269c2a8df5a6ccee2, type: 3}
+    - {fileID: 8300000, guid: 515c61668fcf74694823dbafe2ad7f77, type: 3}
+    volume: 0.9
+  houndAttack:
+    clips:
+    - {fileID: 8300000, guid: 020a5666ed405465c9ab07f17f69f826, type: 3}
+    - {fileID: 8300000, guid: 86628b039749542f8a70ca81efdacfeb, type: 3}
+    - {fileID: 8300000, guid: a1129ff9189084a66afce4ea10e18ae3, type: 3}
+    - {fileID: 8300000, guid: c93582558680740918f074cd80933298, type: 3}
+    - {fileID: 8300000, guid: e9023f83597094d90a14f4cb688657b1, type: 3}
+    volume: 0.8
+  warriorHit:
+    clips:
+    - {fileID: 8300000, guid: 67a71c0b49b374b6f965c97c73ca7924, type: 3}
+    - {fileID: 8300000, guid: 0096ddf6a2d804314b3005219fe83048, type: 3}
+    - {fileID: 8300000, guid: 5188c105d3b3948e5b6e6a108ca47581, type: 3}
+    - {fileID: 8300000, guid: 6a09c654ec8364ca286099f2740e3c71, type: 3}
+    - {fileID: 8300000, guid: 5812de34a37774fdcb08399158a4c46f, type: 3}
+    volume: 0.9
+  archerHit:
+    clips:
+    - {fileID: 8300000, guid: aad4ff927d10e4adbb66d45dfa50f351, type: 3}
+    - {fileID: 8300000, guid: 57e9ed51d643044368ef09e62226247f, type: 3}
+    - {fileID: 8300000, guid: 27cad87bb0d03422ab8a11211cd6e1a4, type: 3}
+    - {fileID: 8300000, guid: 58992544ab7e747f3b6d7f6af70dad16, type: 3}
+    - {fileID: 8300000, guid: cee792fa7d03347fcb1faae44e517019, type: 3}
+    volume: 0.9
+  mageHit:
+    clips:
+    - {fileID: 8300000, guid: 8f1b58e5703cb48f988a94027eeef63d, type: 3}
+    - {fileID: 8300000, guid: 5b41e1a3daae7448290cfddfcff41850, type: 3}
+    - {fileID: 8300000, guid: c5cfb1aac9cec4644b12d726b5c6f7d4, type: 3}
+    - {fileID: 8300000, guid: 5b1f735287f704386ab57e9680d4e3bc, type: 3}
+    - {fileID: 8300000, guid: bd8d9eb81dc094759b977eb35b64f904, type: 3}
+    volume: 0.9
+  monsterHit:
+    clips:
+    - {fileID: 8300000, guid: a34a313da90f148c98c6252e385cec74, type: 3}
+    - {fileID: 8300000, guid: 8186bb3cf24ed444eb01a6d7e91d90ea, type: 3}
+    - {fileID: 8300000, guid: c7ba32daca466437f9fe2829de02e81d, type: 3}
+    - {fileID: 8300000, guid: 91b8a2e063ea64220882534458296cc7, type: 3}
+    - {fileID: 8300000, guid: 2378f3ef8195243908e26c6782c14266, type: 3}
+    volume: 0.9
+  houndSummon:
+    clips:
+    - {fileID: 8300000, guid: 9a9aa8c10b62247399ef2b4f6b05010e, type: 3}
+    - {fileID: 8300000, guid: db23f8f0aebff40d8840c3d47ecbd209, type: 3}
+    - {fileID: 8300000, guid: c677a4ecf8d7847569d4154658a647db, type: 3}
+    - {fileID: 8300000, guid: 43bc183e0336042b0b3744d862134338, type: 3}
+    - {fileID: 8300000, guid: 4c8d8c7544ab645f6b8294a5a815e4fa, type: 3}
+    volume: 0.85
+  cardDraw:
+    clips:
+    - {fileID: 8300000, guid: d64b08bda1dfc4a38b3186822f9f402a, type: 3}
+    - {fileID: 8300000, guid: d428c4dc704da451cb1487a881dc49a1, type: 3}
+    - {fileID: 8300000, guid: 8f5afc76009094c36ac4cd5513094ab1, type: 3}
+    - {fileID: 8300000, guid: 3b3d62e2694e3486da11483d1d75b276, type: 3}
+    - {fileID: 8300000, guid: 4281c8b045fd7425d821fd9a03d6a46f, type: 3}
+    volume: 0.6
+  cardCast:
+    clips:
+    - {fileID: 8300000, guid: 21c5c18c1cec24697ae4784cfdcd28d8, type: 3}
+    - {fileID: 8300000, guid: fc4955f47402d4a87b0ab73ff8081614, type: 3}
+    - {fileID: 8300000, guid: 0028d1d54eeda46059fb5c70c6b8424b, type: 3}
+    - {fileID: 8300000, guid: 994c20ce0165b49dba50cef89c7e03c1, type: 3}
+    - {fileID: 8300000, guid: e6d3c43578fe6499ca74663cb4ef8a3f, type: 3}
+    volume: 0.75
+  turnEnd:
+    clips:
+    - {fileID: 8300000, guid: 5112ac6e738974003819c419ba70a3d4, type: 3}
+    volume: 0.8

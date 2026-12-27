@@ -1,0 +1,380 @@
+[
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/magicion/team_20261205_Magicion_ver1.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/team_20261205_Magicion_ver1.fbx",
+    "bytes": 733932,
+    "sha256": "2c5833b9c1bdd6c05a67ae5779228f34c6402116817106707d52e27bcfb831a0"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/magicion/T_magicion.png",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/T_magicion.png",
+    "bytes": 3668061,
+    "sha256": "368d59352af9c0e5239dad596daac1e6d760df892411798c9e3e0091f2eb19fc"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/magicion/Magicion.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/Magicion.fbx",
+    "bytes": 1063856,
+    "sha256": "98d5be9616276a54739ba506fb7d5645ef9b6f50dd85d56434462f83ae38c601"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/magicion/T_STAFF.jpg",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/T_STAFF.jpg",
+    "bytes": 523577,
+    "sha256": "e8b82d1ebeb7b505453cb959312aa646cfc25f0ca2f88ec377607ebda1fac041"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/archor/team_20261205_Archor_ver1.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/team_20261205_Archor_ver1.fbx",
+    "bytes": 525836,
+    "sha256": "f13782005bd3c1bc6552ae6d6a07eb1131888adae20e132cf31fa3103ddc7a5b"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/archor/T_archor.png",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/T_archor.png",
+    "bytes": 4659674,
+    "sha256": "2ae92536a66cbb6294c54f3a8873057dd4ca683be92bbe76ec4a509994a8521e"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/archor/Archor.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/Archor.fbx",
+    "bytes": 1521344,
+    "sha256": "0cf6ede0180ec39133e18a971108bb256a62f6c6089153deb980a8c48d7dd66f"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/warrior/T_Warrior.png",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/T_Warrior.png",
+    "bytes": 11246713,
+    "sha256": "448acd3e7dcf6cd2d00683c92787791b975f4d3ad07c73c07b95b5175b2c132c"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/warrior/Warrior.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/Warrior.fbx",
+    "bytes": 973552,
+    "sha256": "1271f7f94032e65cf7d696917e6a22a6b348e2716ddc7e05a94332e5c86f43c1"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/warrior/T_Sword.jpg",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/T_Sword.jpg",
+    "bytes": 466821,
+    "sha256": "5f188f9e0512d5566f6596cbc42c42ebba7fd6f8e41f8a36acf45fc6a82bf7bb"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/플레이어블/warrior/team_20261205_Warrior.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/team_20261205_Warrior.fbx",
+    "bytes": 562124,
+    "sha256": "de5dc137b3f77862f778235f1fa3c7f6555ed1c866471dca2abec865d2e60730"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Hit.fbx",
+    "bytes": 404032,
+    "sha256": "89cde37c1586a7edeb4c5fbc3d1e7d608acf26f17c8872a900f4b0bac369c656"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbx",
+    "bytes": 225580,
+    "sha256": "b6cd18f102d8201eb467b1095c98204ccf143afaefb8a270e6bb9a668858c8df"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack.fbx",
+    "bytes": 404048,
+    "sha256": "371b49d2d636a5f34f956ab7fe722e97ecdb80cbcc71c1e21d8348c1d2de0f5f"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/Spellbound_Jjakson_Attack_Hit.fbx",
+    "bytes": 404048,
+    "sha256": "6fdb27b6109dc713ae23cce349f1ffe428602bb6f197dc0dd0dafc3dcfff80ad"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Hit.fbx",
+    "bytes": 380784,
+    "sha256": "1fc0dd72e5193bf3ce4263657a33722df614a573d82e8e5d1ed5936d7f230c5a"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack.fbx",
+    "bytes": 380800,
+    "sha256": "7f89ac2d8f3153b682c87be846379af81b234b1a353e5cf9c1f9ac553b79afba"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbx",
+    "bytes": 212924,
+    "sha256": "a444eb368cbec48a14d30ee8a98c641692a4e825cdd63f0cdd0ffe0068adc364"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/Spellbound_SignBearer_Attack_Hit.fbx",
+    "bytes": 380816,
+    "sha256": "7ca86731095f76f783d129c6d444fa3d9a11a238d84235739fdd2a4afccdc41c"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Hit.fbx",
+    "bytes": 846592,
+    "sha256": "98ea6789442f6bdd0b0cfacc4dbbe8a705dfcba0256ca9bb1d88b5ff129f829d"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack.fbx",
+    "bytes": 846608,
+    "sha256": "43e29d634cba4ffac1b66ec7465133b36d691c7e9ddbc3df363be80f06a14b6b"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbx",
+    "bytes": 590876,
+    "sha256": "befd33c876917bf0fd613331f22c3ed6f8ccb467163c7914939c561e215706df"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack_Hit.fbx",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/Spellbound_Jester_Attack_Hit.fbx",
+    "bytes": 846608,
+    "sha256": "ff9699f6dedc070222f77b5221b51eead2e0eb4ce7261c159a57d22c98f5405d"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbm/tripo_rgb_8731dfc4-0274-46c3-acca-9032c18c921b.jpg",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/박수먹는 광대/tripo_convert_f1c91324-19bc-4aae-a59b-804ebaf5365a.fbm/tripo_rgb_8731dfc4-0274-46c3-acca-9032c18c921b.jpg",
+    "bytes": 1993350,
+    "sha256": "e15c4b7fecfe41f4729716e9be0693db437e03773d887617bdffdf73b04bd125"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbm/tripo_rgb_fe060485-7140-4ae0-80e4-15d4b960e04f.jpg",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/팻말잡이/tripo_convert_bdc468d1-c48d-496a-bf7c-e6f70247ee5f.fbm/tripo_rgb_fe060485-7140-4ae0-80e4-15d4b960e04f.jpg",
+    "bytes": 1579156,
+    "sha256": "dd81fe6531701d1bd06743581a74f9bb75aaa29bb394fe5bd749ff8dffbc7781"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbm/tripo_rgb_122cca92-d68a-4d68-9375-a46f2a4b8975.jpg",
+    "project": "Assets/Art/Combat3D/Source/캐릭터/몬스터/짝손이/tripo_convert_a766916b-5faf-4660-bac6-cce98a89a006.fbm/tripo_rgb_122cca92-d68a-4d68-9375-a46f2a4b8975.jpg",
+    "bytes": 1356036,
+    "sha256": "b5309c16edad3f7339dfc8e8428a1bf060185d6f683001bcb1e6a5baa685035c"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Hood.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Hood.fbx",
+    "bytes": 48432,
+    "sha256": "8e1067c6299f2044591d88dbb1c7a42947b08abf388875a09a1aaef315088701"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Monster.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Monster.fbx",
+    "bytes": 45968,
+    "sha256": "18cfdabf534604344f30b166288bcce78b17cb4b06b31aded3440f69efc37109"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Money.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage Money.fbx",
+    "bytes": 85328,
+    "sha256": "93a83223e737082dd59d3755941c9619f32b2fffa5499fc32121db36258e40eb"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Plane/SM Prop Plane.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Plane/SM Prop Plane.fbx",
+    "bytes": 79808,
+    "sha256": "bc47650eb7c3365a4adc07956f411620df56135c904dfdd9ad191100d68a6afb"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Plane/T Prop plan BaseColor.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Plane/T Prop plan BaseColor.png",
+    "bytes": 2250190,
+    "sha256": "ea48df4759f78e3cca80b8f49f40f25eed2fd0ad093614d8fc41c951d5d382e0"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/T Prop Box Normal.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/T Prop Box Normal.png",
+    "bytes": 11887574,
+    "sha256": "5f58d045f5b69a098c05dd15e1daf1f6530f9896f36eb51ad9c613eb3beaaa20"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/T Prop Box AO.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/T Prop Box AO.png",
+    "bytes": 1622941,
+    "sha256": "719f66742d306876717881cc0f7943de813b297832c8d56e2b30328d506341c8"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/T Prop Box Roughness.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/T Prop Box Roughness.png",
+    "bytes": 1067689,
+    "sha256": "cfa1f8ab1583a7753301b761502f1d2af58b57b69ac6d3acfdca7c67cd65889f"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/T Prop Box Base Color.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/T Prop Box Base Color.png",
+    "bytes": 4119870,
+    "sha256": "901f6b819e93a0ab83f4dcfadc14c4eb963a504b678ada74780190d44268cf17"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/SM Prop Box.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/SM Prop Box.fbx",
+    "bytes": 49616,
+    "sha256": "4f7770e6612b2b1a23485e63ff73448d2d42316dd9deba0b123b5070272c6d02"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Box/T Prop Box Metallic.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Box/T Prop Box Metallic.png",
+    "bytes": 288294,
+    "sha256": "83301fc756d383566258ee471ef6734d1aee12cf652dd5b8880e160e309fe242"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Metallic.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Metallic.png",
+    "bytes": 10211,
+    "sha256": "93a82ba8e7b1ede59b30a24b3e83d68cd451a6d77ee4da73bcc4673c8227212b"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/T Prop Chair AO.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/T Prop Chair AO.png",
+    "bytes": 2064209,
+    "sha256": "6d24cc6e82d862298e3bd39737c917928e670bff3532bec57bf25ad10da95cf7"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/T Prop Chair BaseColor.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/T Prop Chair BaseColor.png",
+    "bytes": 4987454,
+    "sha256": "0dc9e5cd85a1d0b3bd5628e4e17f00ef10900cb6afe50a45a0014b76703e08b7"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Normal.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Normal.png",
+    "bytes": 11371995,
+    "sha256": "c537d9cc9aa558c38383f0174955a63b3a2566fc3f8a6e8607bc83b05521d602"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Roughness.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/T Prop Chair Roughness.png",
+    "bytes": 752700,
+    "sha256": "4d1d131f1e2db08d79af2d80416e970e2646e12d568d8884fa61d3e5ed536ce0"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/SM Prop Chair2.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/SM Prop Chair2.fbx",
+    "bytes": 70240,
+    "sha256": "3d58dcb11499d587bc537a0558a874343eeadd25a49a6b1c7e9a6072f9c71bb2"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Chair/SM Prop Chair1.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Chair/SM Prop Chair1.fbx",
+    "bytes": 41136,
+    "sha256": "3847bccdbfa9e56b6f130fb21e3f157a3ad8cb158a61705f74f8960320f8b399"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Roughness.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Roughness.png",
+    "bytes": 2278083,
+    "sha256": "bc99096ee4dff347f0f87cfa21295ab7033b7cb7924f6ebfd9e92cb4c1ab53a6"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 AO.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 AO.png",
+    "bytes": 2033225,
+    "sha256": "1dbdfa8872b77072878600a3a300e434a0375776d42d35321484a83e71da0090"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 OP.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 OP.png",
+    "bytes": 617940,
+    "sha256": "545f3a1cef147a1d980f7bcfb27fa6d142bb6e79a69e2cd0215e06fb23aad671"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Metallic.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Metallic.png",
+    "bytes": 4166,
+    "sha256": "41a8c2d58782abca9d4b79dc2b4d59fa460a731b081212ba4723c7b64017b780"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/SM Prop Stage1.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/SM Prop Stage1.fbx",
+    "bytes": 196432,
+    "sha256": "11fa247f6be897a6bb84860834cfa159bc0c302f3dbf51fdddd3e691315d1d43"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Normal.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 Normal.png",
+    "bytes": 19201447,
+    "sha256": "d2c0ebecd9ea1fc4fef6ffbcb25905943ef93f42465b857f32ffaa0b906a7ba8"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 BaseColor.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage1/T Prop Stage1 BaseColor.png",
+    "bytes": 7040816,
+    "sha256": "ffff2ef166a6d9b458a764570afd8e2661dc81c66d5df102d82a1a5c0d18ab6b"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage Curtain1.abc",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage Curtain1.abc",
+    "bytes": 16667091,
+    "sha256": "26460aec45edd195234a8c185d2825afb370d4d50496766da9a8e006f0ea0614"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage Curtain2.abc",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage Curtain2.abc",
+    "bytes": 16667091,
+    "sha256": "a35832f13e9efdd131cb71693a1e45398b045bba4a9e97431dc1872848febabc"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Roughness.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Roughness.png",
+    "bytes": 2579301,
+    "sha256": "acd53d85c3934347d7e1d3a1a34d6debe6f22134ed3d539c912da20ef63950aa"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage2.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/SM Prop Stage2.fbx",
+    "bytes": 34416,
+    "sha256": "e9af270499c1894a1b5c0dbc1e34827339ed50700e04eac80bfd5c5f619ad47e"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 AO.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 AO.png",
+    "bytes": 1786631,
+    "sha256": "bce1fee052ce51e2de21e7980ff489e24fd58e9eb649aed9904c46c6d114b0a5"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Metallic.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Metallic.png",
+    "bytes": 4166,
+    "sha256": "41a8c2d58782abca9d4b79dc2b4d59fa460a731b081212ba4723c7b64017b780"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 OP.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 OP.png",
+    "bytes": 527081,
+    "sha256": "1af822e0ecb8938d91878bebae2ebbed2cdeec536103882b29e29ae9bab19361"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Normal.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 Normal.png",
+    "bytes": 22012380,
+    "sha256": "1e9d2f1bd6ca964a618b1d808d8a0ff4111e511957c70278f2fad507f3cecf3e"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 BaseColor.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage2/T Prop Stage2 BaseColor.png",
+    "bytes": 7158247,
+    "sha256": "aae2365798e2d8b0de4bbaa4dc08180a5ecb122602a24bd15ed580be8e44ef4d"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/SM Prop Stage3.fbx",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/SM Prop Stage3.fbx",
+    "bytes": 21472,
+    "sha256": "a8887b00015bbf80af6589895b0be892b41f49c379bd485d0dda73326fa52ebd"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/T Prop Stage3 BaseColor2.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/T Prop Stage3 BaseColor2.png",
+    "bytes": 3202048,
+    "sha256": "fa988f9e9ec275b04887658605d2f39ee5b0b65c2e00f9b3c85199790e77b83a"
+  },
+  {
+    "source": "/Users/jonngm/Downloads/3D 모델링/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/T Prop Stage3 BaseColor1.png",
+    "project": "Assets/Art/Combat3D/Source/배경/Prop Stage Package/SM Prop Stage/SM Prop Stage3/T Prop Stage3 BaseColor1.png",
+    "bytes": 8350766,
+    "sha256": "ce10be0b943676ff767899dbce47c19f33dd5a397867135b5f71bc4ae8b2a130"
+  }
+]

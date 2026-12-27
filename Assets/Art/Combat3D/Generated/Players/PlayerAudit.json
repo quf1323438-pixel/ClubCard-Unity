@@ -1,0 +1,493 @@
+{
+    "generated": "2026-12-07T02:48:21",
+    "unityVersion": "6000.0.62f1",
+    "urpLitFound": true,
+    "items": [
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/Warrior.fbx",
+            "role": "Warrior",
+            "exists": true,
+            "excludedStatic": false,
+            "animationType": "Generic",
+            "avatarValid": "True",
+            "importError": "",
+            "meshCount": 2,
+            "skinnedCount": 1,
+            "triangles": 11515,
+            "materialCount": 4,
+            "boneCount": 51,
+            "bindBoundsUnsampledSize": "(0.4773, 1.2238, 0.7073)",
+            "bindBoundsSize": "(0.477, 1.224, 0.707)",
+            "bindBoundsMin": "(-0.255, -0.056, -0.149)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "low poly character 3d model",
+                    "type": "SkinnedMeshRenderer",
+                    "mesh": "low poly character 3d model",
+                    "rootBone": "Pelvis",
+                    "parent": "Warrior(Clone)",
+                    "tris": 9483,
+                    "verts": 19894,
+                    "bones": 51,
+                    "materials": [
+                        "warrior [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "silver sword 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "silver sword 3d model",
+                    "rootBone": "(non-skinned) parents: Weapon_Socket_R<Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest<",
+                    "parent": "Weapon_Socket_R",
+                    "tris": 2032,
+                    "verts": 1453,
+                    "bones": 0,
+                    "materials": [
+                        "Duo Sword - Steel Fittings [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Duo Sword - Dark Grip [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Duo Sword - Silver Blade [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)",
+                        "(none)",
+                        "(none)"
+                    ]
+                }
+            ],
+            "clips": [
+                {
+                    "name": "Take 001",
+                    "length": 9.566667556762696,
+                    "frameRate": 30.0,
+                    "loopTime": false,
+                    "frames": 287,
+                    "rootDeltaMax": 0.13321766257286073,
+                    "rootDeltaNote": "월드 거리(원본 단위). 모델 높이 1.22 대비 11 %. 큰 값이면 root 이동 포함(prefab은 root lock 적용)",
+                    "sampledBoundsSize": [
+                        "0 %: size=(0.477, 1.224, 0.707) center=(-0.017, 0.556, 0.205)",
+                        "25 %: size=(0.477, 1.220, 0.727) center=(-0.015, 0.553, 0.215)",
+                        "50 %: size=(0.627, 1.443, 0.616) center=(0.016, 0.664, -0.078)",
+                        "75 %: size=(0.477, 1.221, 0.719) center=(-0.015, 0.555, 0.212)",
+                        "100 %: size=(0.477, 1.224, 0.707) center=(-0.017, 0.556, 0.205)"
+                    ],
+                    "maxBoundsGrowthVsBind": 1.1323959827423096
+                }
+            ],
+            "notes": [
+                "비스킨 메시 'silver sword 3d model': 부모 체인 Weapon_Socket_R<Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest< → 무기 연결 확인 필요",
+                "Take 구간은 전체=정식 공격 확정 아님. PM 관찰 후 구간 지정."
+            ]
+        },
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/Archor.fbx",
+            "role": "Archer",
+            "exists": true,
+            "excludedStatic": false,
+            "animationType": "Generic",
+            "avatarValid": "True",
+            "importError": "",
+            "meshCount": 4,
+            "skinnedCount": 1,
+            "triangles": 10217,
+            "materialCount": 7,
+            "boneCount": 51,
+            "bindBoundsUnsampledSize": "(0.7575, 1.0349, 0.7611)",
+            "bindBoundsSize": "(0.757, 1.035, 0.761)",
+            "bindBoundsMin": "(-0.538, -0.051, -0.418)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "fantasy character 3d model",
+                    "type": "SkinnedMeshRenderer",
+                    "mesh": "fantasy character 3d model",
+                    "rootBone": "Pelvis",
+                    "parent": "Archor(Clone)",
+                    "tris": 9537,
+                    "verts": 19670,
+                    "bones": 51,
+                    "materials": [
+                        "archor [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "Bow",
+                    "type": "MeshRenderer",
+                    "mesh": "Bow",
+                    "rootBone": "(non-skinned) parents: Hand_L<Forearm_L<UpperArm_L<Clavicle_L<Chest<Spine<",
+                    "parent": "Hand_L",
+                    "tris": 540,
+                    "verts": 804,
+                    "bones": 0,
+                    "materials": [
+                        "Bow_Wood [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Bow_Leather [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Bow_Wrap [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)",
+                        "(none)",
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "Bowstring",
+                    "type": "MeshRenderer",
+                    "mesh": "Bowstring",
+                    "rootBone": "(non-skinned) parents: Bow<Hand_L<Forearm_L<UpperArm_L<Clavicle_L<Chest<",
+                    "parent": "Bow",
+                    "tris": 20,
+                    "verts": 32,
+                    "bones": 0,
+                    "materials": [
+                        "Bow_Wrap [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "Arrow",
+                    "type": "MeshRenderer",
+                    "mesh": "Arrow",
+                    "rootBone": "(non-skinned) parents: Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest<Spine<",
+                    "parent": "Hand_R",
+                    "tris": 120,
+                    "verts": 232,
+                    "bones": 0,
+                    "materials": [
+                        "Arrow_Shaft [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Bow_Wrap [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Arrow_Feather [Shader Graphs/PhysicalMaterial3DsMax]",
+                        "Arrow_Head [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)",
+                        "(none)",
+                        "(none)",
+                        "(none)"
+                    ]
+                }
+            ],
+            "clips": [
+                {
+                    "name": "Take 001",
+                    "length": 7.466667175292969,
+                    "frameRate": 30.0,
+                    "loopTime": false,
+                    "frames": 224,
+                    "rootDeltaMax": 0.18244096636772157,
+                    "rootDeltaNote": "월드 거리(원본 단위). 모델 높이 1.03 대비 18 %. 큰 값이면 root 이동 포함(prefab은 root lock 적용)",
+                    "sampledBoundsSize": [
+                        "0 %: size=(0.757, 1.035, 0.761) center=(-0.159, 0.467, -0.037)",
+                        "25 %: size=(0.756, 1.041, 0.762) center=(-0.159, 0.470, -0.038)",
+                        "50 %: size=(0.550, 1.035, 0.833) center=(-0.062, 0.467, 0.271)",
+                        "75 %: size=(3.455, 1.035, 3.429) center=(-1.467, 0.466, 1.556)",
+                        "100 %: size=(10.300, 1.063, 9.983) center=(-4.930, 0.481, 4.854)"
+                    ],
+                    "maxBoundsGrowthVsBind": 9.644967079162598
+                }
+            ],
+            "notes": [
+                "비스킨 메시 'Bow': 부모 체인 Hand_L<Forearm_L<UpperArm_L<Clavicle_L<Chest<Spine< → 무기 연결 확인 필요",
+                "비스킨 메시 'Bowstring': 부모 체인 Bow<Hand_L<Forearm_L<UpperArm_L<Clavicle_L<Chest< → 무기 연결 확인 필요",
+                "비스킨 메시 'Arrow': 부모 체인 Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest<Spine< → 무기 연결 확인 필요",
+                "Take 구간은 전체=정식 공격 확정 아님. PM 관찰 후 구간 지정."
+            ]
+        },
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/Magicion.fbx",
+            "role": "Mage",
+            "exists": true,
+            "excludedStatic": false,
+            "animationType": "Generic",
+            "avatarValid": "True",
+            "importError": "",
+            "meshCount": 2,
+            "skinnedCount": 1,
+            "triangles": 14159,
+            "materialCount": 2,
+            "boneCount": 51,
+            "bindBoundsUnsampledSize": "(0.8882, 1.0126, 0.7512)",
+            "bindBoundsSize": "(0.888, 1.013, 0.751)",
+            "bindBoundsMin": "(-0.255, -0.042, -0.240)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "magic staff 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "magic staff 3d model",
+                    "rootBone": "(non-skinned) parents: Staff_Socket_R<Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest<",
+                    "parent": "Staff_Socket_R",
+                    "tris": 4710,
+                    "verts": 9598,
+                    "bones": 0,
+                    "materials": [
+                        "STAFF [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "stylized character 3d model",
+                    "type": "SkinnedMeshRenderer",
+                    "mesh": "stylized character 3d model",
+                    "rootBone": "Pelvis",
+                    "parent": "Magicion(Clone)",
+                    "tris": 9449,
+                    "verts": 19703,
+                    "bones": 51,
+                    "materials": [
+                        "T_magision [Shader Graphs/PhysicalMaterial3DsMax]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                }
+            ],
+            "clips": [
+                {
+                    "name": "Take 001",
+                    "length": 7.4666666984558109,
+                    "frameRate": 30.0,
+                    "loopTime": false,
+                    "frames": 224,
+                    "rootDeltaMax": 0.13212132453918458,
+                    "rootDeltaNote": "월드 거리(원본 단위). 모델 높이 1.01 대비 13 %. 큰 값이면 root 이동 포함(prefab은 root lock 적용)",
+                    "sampledBoundsSize": [
+                        "0 %: size=(0.888, 1.013, 0.751) center=(0.189, 0.465, 0.136)",
+                        "25 %: size=(0.885, 1.018, 0.746) center=(0.187, 0.467, 0.139)",
+                        "50 %: size=(0.851, 1.117, 0.721) center=(0.146, 0.517, 0.091)",
+                        "75 %: size=(0.887, 1.014, 0.747) center=(0.188, 0.465, 0.138)",
+                        "100 %: size=(0.888, 1.013, 0.751) center=(0.189, 0.465, 0.136)"
+                    ],
+                    "maxBoundsGrowthVsBind": 1.0238572359085084
+                }
+            ],
+            "notes": [
+                "비스킨 메시 'magic staff 3d model': 부모 체인 Staff_Socket_R<Hand_R<Forearm_R<UpperArm_R<Clavicle_R<Chest< → 무기 연결 확인 필요",
+                "Take 구간은 전체=정식 공격 확정 아님. PM 관찰 후 구간 지정."
+            ]
+        },
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/team_20261205_Warrior.fbx",
+            "role": "excluded-static",
+            "exists": true,
+            "excludedStatic": true,
+            "animationType": "Generic",
+            "avatarValid": "none",
+            "importError": "",
+            "meshCount": 2,
+            "skinnedCount": 0,
+            "triangles": 11515,
+            "materialCount": 2,
+            "boneCount": 0,
+            "bindBoundsUnsampledSize": "(0.9810, 0.9995, 0.2075)",
+            "bindBoundsSize": "(0.981, 1.000, 0.208)",
+            "bindBoundsMin": "(-0.490, 0.000, -0.104)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "low poly character 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "low poly character 3d model",
+                    "rootBone": "(non-skinned) parents: team_20261205_Warrior(Clone)<",
+                    "parent": "team_20261205_Warrior(Clone)",
+                    "tris": 9483,
+                    "verts": 19894,
+                    "bones": 0,
+                    "materials": [
+                        "warrior [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/T_Warrior.png"
+                    ]
+                },
+                {
+                    "name": "silver sword 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "silver sword 3d model",
+                    "rootBone": "(non-skinned) parents: team_20261205_Warrior(Clone)<",
+                    "parent": "team_20261205_Warrior(Clone)",
+                    "tris": 2032,
+                    "verts": 1453,
+                    "bones": 0,
+                    "materials": [
+                        "T_Sword [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "Assets/Art/Combat3D/Source/캐릭터/플레이어블/warrior/T_Sword.jpg"
+                    ]
+                }
+            ],
+            "clips": [],
+            "notes": [
+                "스킨드 메시 없음",
+                "클립 없음"
+            ]
+        },
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/team_20261205_Archor_ver1.fbx",
+            "role": "excluded-static",
+            "exists": true,
+            "excludedStatic": true,
+            "animationType": "Generic",
+            "avatarValid": "none",
+            "importError": "",
+            "meshCount": 4,
+            "skinnedCount": 0,
+            "triangles": 10217,
+            "materialCount": 7,
+            "boneCount": 0,
+            "bindBoundsUnsampledSize": "(0.9839, 0.9995, 0.6180)",
+            "bindBoundsSize": "(0.984, 1.000, 0.618)",
+            "bindBoundsMin": "(-0.492, 0.000, -0.241)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "Arrow",
+                    "type": "MeshRenderer",
+                    "mesh": "Arrow",
+                    "rootBone": "(non-skinned) parents: team_20261205_Archor_ver1(Clone)<",
+                    "parent": "team_20261205_Archor_ver1(Clone)",
+                    "tris": 120,
+                    "verts": 232,
+                    "bones": 0,
+                    "materials": [
+                        "Arrow_Shaft [Universal Render Pipeline/Lit]",
+                        "Bow_Wrap [Universal Render Pipeline/Lit]",
+                        "Arrow_Feather [Universal Render Pipeline/Lit]",
+                        "Arrow_Head [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "(none)",
+                        "(none)",
+                        "(none)",
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "Bow",
+                    "type": "MeshRenderer",
+                    "mesh": "Bow",
+                    "rootBone": "(non-skinned) parents: team_20261205_Archor_ver1(Clone)<",
+                    "parent": "team_20261205_Archor_ver1(Clone)",
+                    "tris": 540,
+                    "verts": 804,
+                    "bones": 0,
+                    "materials": [
+                        "Bow_Wood [Universal Render Pipeline/Lit]",
+                        "Bow_Leather [Universal Render Pipeline/Lit]",
+                        "Bow_Wrap [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "(none)",
+                        "(none)",
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "Bowstring",
+                    "type": "MeshRenderer",
+                    "mesh": "Bowstring",
+                    "rootBone": "(non-skinned) parents: team_20261205_Archor_ver1(Clone)<",
+                    "parent": "team_20261205_Archor_ver1(Clone)",
+                    "tris": 20,
+                    "verts": 32,
+                    "bones": 0,
+                    "materials": [
+                        "Bow_Wrap [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "(none)"
+                    ]
+                },
+                {
+                    "name": "fantasy character 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "fantasy character 3d model",
+                    "rootBone": "(non-skinned) parents: team_20261205_Archor_ver1(Clone)<",
+                    "parent": "team_20261205_Archor_ver1(Clone)",
+                    "tris": 9537,
+                    "verts": 19669,
+                    "bones": 0,
+                    "materials": [
+                        "archor [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "Assets/Art/Combat3D/Source/캐릭터/플레이어블/archor/T_archor.png"
+                    ]
+                }
+            ],
+            "clips": [],
+            "notes": [
+                "스킨드 메시 없음",
+                "클립 없음"
+            ]
+        },
+        {
+            "path": "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/team_20261205_Magicion_ver1.fbx",
+            "role": "excluded-static",
+            "exists": true,
+            "excludedStatic": true,
+            "animationType": "Generic",
+            "avatarValid": "none",
+            "importError": "",
+            "meshCount": 2,
+            "skinnedCount": 0,
+            "triangles": 14159,
+            "materialCount": 2,
+            "boneCount": 0,
+            "bindBoundsUnsampledSize": "(0.9077, 0.9995, 0.6761)",
+            "bindBoundsSize": "(0.908, 1.000, 0.676)",
+            "bindBoundsMin": "(-0.454, 0.000, -0.179)",
+            "forwardHint": "원본 정면은 자동판정 불가: PM이 씬에서 눈으로 확인 후 Spec.yawToPlusX 확정",
+            "renderers": [
+                {
+                    "name": "magic staff 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "magic staff 3d model",
+                    "rootBone": "(non-skinned) parents: team_20261205_Magicion_ver1(Clone)<",
+                    "parent": "team_20261205_Magicion_ver1(Clone)",
+                    "tris": 4710,
+                    "verts": 9598,
+                    "bones": 0,
+                    "materials": [
+                        "STAFF [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/T_STAFF.jpg"
+                    ]
+                },
+                {
+                    "name": "stylized character 3d model",
+                    "type": "MeshRenderer",
+                    "mesh": "stylized character 3d model",
+                    "rootBone": "(non-skinned) parents: team_20261205_Magicion_ver1(Clone)<",
+                    "parent": "team_20261205_Magicion_ver1(Clone)",
+                    "tris": 9449,
+                    "verts": 19703,
+                    "bones": 0,
+                    "materials": [
+                        "T_magision [Universal Render Pipeline/Lit]"
+                    ],
+                    "textures": [
+                        "Assets/Art/Combat3D/Source/캐릭터/플레이어블/magicion/T_magicion.png"
+                    ]
+                }
+            ],
+            "clips": [],
+            "notes": [
+                "스킨드 메시 없음",
+                "클립 없음"
+            ]
+        }
+    ]
+}

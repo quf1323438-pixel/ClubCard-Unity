@@ -1,0 +1,45 @@
+{
+  "figmaFileKey": "ntuHQuGd2ZHSDQYLAQPApw",
+  "acquiredBy": "대표(Codex)가 로그인된 Chrome에서 Figma 개별 이미지 레이어를 이미지 다운로드로 확보 (2026-12-06). 스크린샷 아님. 원본 재가공 없음.",
+  "import": {
+    "textureType": "Sprite (Single)",
+    "pixelsPerUnit": 100,
+    "pivot": "하단 중앙 (0.5, 0)",
+    "alphaIsTransparency": true,
+    "mipmaps": false,
+    "appliedBy": "Assets/Editor/CombatArtSceneSetup.cs ImportMonsterSprites (이 폴더의 PNG 3장만)"
+  },
+  "usage": "정적 테스트 자세. 전투 자세·바라보는 방향·행동 프레임은 기획 미정.",
+  "images": {
+    "PairHand": {
+      "file": "PairHand.png",
+      "monster": "짝손이",
+      "figmaNode": "344:38",
+      "sha1": "c03be937616ff0ff0a7b09b53e65297a55813937",
+      "size": "1199x1312",
+      "alpha": true,
+      "opaqueBounds": "x 120-950, y 86-1174 (아래 투명 여백 137px)",
+      "pose": "정면, 손가락 두 개로 서 있는 장갑 손, 정적"
+    },
+    "SignHolder": {
+      "file": "SignHolder.png",
+      "monster": "팻말잡이",
+      "figmaNode": "344:48",
+      "sha1": "e5b5a68b062092e582c53a106dca10aa8e33810e",
+      "size": "1199x1312",
+      "alpha": true,
+      "opaqueBounds": "x 156-1042, y 132-1154 (아래 투명 여백 157px)",
+      "pose": "정면, 박수 그림 나무 팻말에 다리가 달린 형태, 정적"
+    },
+    "Clown": {
+      "file": "Clown.png",
+      "monster": "박수 먹는 광대",
+      "figmaNode": "344:28",
+      "sha1": "a6a347ee9ba200b25fabecf230cff74fe296500e",
+      "size": "1199x1312",
+      "alpha": true,
+      "opaqueBounds": "x 26-1172, y 64-1266 (아래 투명 여백 45px)",
+      "pose": "정면, 양손 장갑을 벌린 광대, 정적"
+    }
+  }
+}
